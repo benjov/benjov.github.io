@@ -431,6 +431,25 @@
             border-radius: 999px;
         }
 
+        .tarjeta-links {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding-top: 0.75rem;
+            border-top: 1px solid var(--borde);
+        }
+
+        .seccion-subtitulo {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin: 0 0 1.25rem;
+        }
+
+        .seccion-subtitulo:not(:first-child) {
+            margin-top: 3rem;
+        }
+
         /* ============================================================
            DOCENCIA
            ============================================================ */
@@ -683,7 +702,7 @@
             <li><a href="#inicio"><span lang="es">Inicio</span><span lang="en">Home</span></a></li>
             <li><a href="#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a></li>
             <li><a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a></li>
-            <li><a href="#proyectos-ia"><span lang="es">Proyectos IA</span><span lang="en">AI Projects</span></a></li>
+            <li><a href="#proyectos-ia"><span lang="es">Proyectos</span><span lang="en">Projects</span></a></li>
             <li><a href="#docencia"><span lang="es">Docencia</span><span lang="en">Teaching</span></a></li>
             <li><a href="#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a></li>
             <li><a href="#habilidades"><span lang="es">Habilidades</span><span lang="en">Skills</span></a></li>
@@ -917,11 +936,13 @@
      ================================================================ -->
 <section id="proyectos-ia">
     <div class="contenedor">
-        <h2 class="seccion-titulo"><span lang="es">Proyectos de IA destacados</span><span lang="en">Featured AI projects</span></h2>
+        <h2 class="seccion-titulo"><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
         <p class="seccion-intro">
-            <span lang="es">Reconocimientos e investigación aplicada en procesamiento de lenguaje natural, IA generativa e IA responsable.</span>
-            <span lang="en">Awards and applied research in natural language processing, generative AI and responsible AI.</span>
+            <span lang="es">Reconocimientos, investigación aplicada y repositorios propios en procesamiento de lenguaje natural, IA generativa, agentes de IA e investigación económica.</span>
+            <span lang="en">Awards, applied research and personal repositories in natural language processing, generative AI, AI agents and economic research.</span>
         </p>
+
+        <h3 class="seccion-subtitulo"><span lang="es">Reconocimientos y proyectos destacados</span><span lang="en">Awards &amp; featured projects</span></h3>
 
         <div class="tarjetas-grid">
 
@@ -964,6 +985,152 @@
                     <span class="tag-tecnologia"><span lang="es">Política pública</span><span lang="en">Public policy</span></span>
                     <span class="tag-tecnologia"><span lang="es">Género</span><span lang="en">Gender</span></span>
                     <span class="tag-tecnologia">IA</span>
+                </div>
+            </article>
+
+        </div>
+
+        <h3 class="seccion-subtitulo"><span lang="es">Repositorios y demos en GitHub</span><span lang="en">GitHub repositories &amp; demos</span></h3>
+        <p class="seccion-intro">
+            <span lang="es">Una selección de repositorios propios (<a href="https://github.com/benjov?tab=repositories" target="_blank" rel="noopener">ver todos en GitHub</a>): demos de agentes de IA y RAG, y código de réplica de investigación aplicada.</span>
+            <span lang="en">A selection of my own repositories (<a href="https://github.com/benjov?tab=repositories" target="_blank" rel="noopener">see all on GitHub</a>): AI-agent and RAG demos, plus applied-research replication code.</span>
+        </p>
+
+        <div class="tarjetas-grid">
+
+            <article class="tarjeta">
+                <span class="tarjeta-etiqueta"><span lang="es">Demo · IA generativa</span><span lang="en">Demo · Generative AI</span></span>
+                <h3 class="tarjeta-titulo">Norma Plus</h3>
+                <p class="tarjeta-descripcion">
+                    <span lang="es">Chatbot de IA generativa (RAG) para consultar acervos normativos y regulatorios en lenguaje natural.</span>
+                    <span lang="en">Generative-AI (RAG) chatbot for querying regulatory and legal archives in natural language.</span>
+                </p>
+                <div class="tarjeta-tecnologias">
+                    <span class="tag-tecnologia">Python</span>
+                    <span class="tag-tecnologia">RAG</span>
+                    <span class="tag-tecnologia">LLMs</span>
+                </div>
+                <div class="tarjeta-links">
+                    <a href="https://github.com/benjov/Demo_NormaChatVS" target="_blank" rel="noopener"><span lang="es">Ver repositorio →</span><span lang="en">View repository →</span></a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <span class="tarjeta-etiqueta"><span lang="es">Demo · Agentes de IA</span><span lang="en">Demo · AI agents</span></span>
+                <h3 class="tarjeta-titulo"><span lang="es">Agente sobre bases de datos SQL</span><span lang="en">SQL database agent</span></h3>
+                <p class="tarjeta-descripcion">
+                    <span lang="es">Agente de IA capaz de consultar y analizar una base de datos SQL a partir de preguntas en lenguaje natural.</span>
+                    <span lang="en">AI agent that queries and analyzes a SQL database from natural-language questions.</span>
+                </p>
+                <div class="tarjeta-tecnologias">
+                    <span class="tag-tecnologia">Python</span>
+                    <span class="tag-tecnologia">SQL</span>
+                    <span class="tag-tecnologia"><span lang="es">Agentes de IA</span><span lang="en">AI agents</span></span>
+                </div>
+                <div class="tarjeta-links">
+                    <a href="https://github.com/benjov/Demo_Agent_SSQL" target="_blank" rel="noopener"><span lang="es">Ver repositorio →</span><span lang="en">View repository →</span></a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <span class="tarjeta-etiqueta"><span lang="es">Demo · Sistemas multiagente</span><span lang="en">Demo · Multi-agent systems</span></span>
+                <h3 class="tarjeta-titulo"><span lang="es">Multiagentes para trading y análisis financiero</span><span lang="en">Multi-agent trading &amp; financial analysis</span></h3>
+                <p class="tarjeta-descripcion">
+                    <span lang="es">Sistemas de agentes de IA colaborativos aplicados al análisis financiero y de estrategias de trading.</span>
+                    <span lang="en">Collaborative AI-agent systems applied to financial analysis and trading strategies.</span>
+                </p>
+                <div class="tarjeta-tecnologias">
+                    <span class="tag-tecnologia">Python</span>
+                    <span class="tag-tecnologia"><span lang="es">Agentes de IA</span><span lang="en">AI agents</span></span>
+                    <span class="tag-tecnologia"><span lang="es">Finanzas</span><span lang="en">Finance</span></span>
+                </div>
+                <div class="tarjeta-links">
+                    <a href="https://github.com/benjov/Demo_MultiAgents_Financial" target="_blank" rel="noopener"><span lang="es">Ver repositorio →</span><span lang="en">View repository →</span></a>
+                    <a href="https://github.com/benjov/Demo_MultiAgents_Trading" target="_blank" rel="noopener"><span lang="es">Ver otro repositorio →</span><span lang="en">View another repo →</span></a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <span class="tarjeta-etiqueta"><span lang="es">Demo · Agentes de IA</span><span lang="en">Demo · AI agents</span></span>
+                <h3 class="tarjeta-titulo"><span lang="es">Agente INPC México</span><span lang="en">Mexico CPI agent</span></h3>
+                <p class="tarjeta-descripcion">
+                    <span lang="es">Aplicación conversacional (Streamlit + LLM) para analizar y visualizar el Índice Nacional de Precios al Consumidor de México, con datos del INEGI de 2000 a la fecha.</span>
+                    <span lang="en">Conversational app (Streamlit + LLM) to analyze and visualize Mexico's Consumer Price Index, using INEGI data from 2000 to date.</span>
+                </p>
+                <div class="tarjeta-tecnologias">
+                    <span class="tag-tecnologia">Python</span>
+                    <span class="tag-tecnologia">Streamlit</span>
+                    <span class="tag-tecnologia">LLMs</span>
+                </div>
+                <div class="tarjeta-links">
+                    <a href="https://github.com/benjov/INPC_agente" target="_blank" rel="noopener"><span lang="es">Ver repositorio →</span><span lang="en">View repository →</span></a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <span class="tarjeta-etiqueta"><span lang="es">Demo · IA generativa</span><span lang="en">Demo · Generative AI</span></span>
+                <h3 class="tarjeta-titulo"><span lang="es">Análisis semántico de riesgo fiscal y regulatorio</span><span lang="en">Semantic analysis of fiscal &amp; regulatory risk</span></h3>
+                <p class="tarjeta-descripcion">
+                    <span lang="es">App para Analítica Boutique que ilustra un procedimiento de análisis por embeddings, PCA y convex hull sobre textos fiscales y regulatorios.</span>
+                    <span lang="en">App for Analítica Boutique showcasing an embeddings + PCA + convex-hull analysis pipeline over fiscal and regulatory text.</span>
+                </p>
+                <div class="tarjeta-tecnologias">
+                    <span class="tag-tecnologia">Python</span>
+                    <span class="tag-tecnologia">Embeddings</span>
+                    <span class="tag-tecnologia">Streamlit</span>
+                </div>
+                <div class="tarjeta-links">
+                    <a href="https://github.com/benjov/Demo-Embedding-V1" target="_blank" rel="noopener"><span lang="es">Ver repositorio →</span><span lang="en">View repository →</span></a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <span class="tarjeta-etiqueta"><span lang="es">Réplica de investigación</span><span lang="en">Research replication</span></span>
+                <h3 class="tarjeta-titulo"><span lang="es">Género y encadenamiento de viajes</span><span lang="en">Gender &amp; trip chaining</span></h3>
+                <p class="tarjeta-descripcion">
+                    <span lang="es">Materiales de réplica de la investigación sobre género, desventaja y encadenamiento de viajes en la Zona Metropolitana del Valle de México, con la Encuesta Origen-Destino 2017.</span>
+                    <span lang="en">Replication materials for the research on gender, disadvantage and trip chaining in the Mexico City Metropolitan Area, using the 2017 Origin-Destination Survey.</span>
+                </p>
+                <div class="tarjeta-tecnologias">
+                    <span class="tag-tecnologia">R</span>
+                    <span class="tag-tecnologia"><span lang="es">Microdatos</span><span lang="en">Microdata</span></span>
+                    <span class="tag-tecnologia"><span lang="es">Género</span><span lang="en">Gender</span></span>
+                </div>
+                <div class="tarjeta-links">
+                    <a href="https://github.com/benjov/Gender-disadvantage-and-trip-chaining" target="_blank" rel="noopener"><span lang="es">Ver repositorio →</span><span lang="en">View repository →</span></a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <span class="tarjeta-etiqueta"><span lang="es">Réplica académica</span><span lang="en">Academic replication</span></span>
+                <h3 class="tarjeta-titulo"><span lang="es">Poder de mercado y bienestar social en México</span><span lang="en">Market power &amp; social welfare in Mexico</span></h3>
+                <p class="tarjeta-descripcion">
+                    <span lang="es">Réplica en Python del estudio de Aradillas López (2018) sobre el impacto del poder de mercado en el bienestar de los hogares mexicanos (COFECE, ENIGH 2014), con base para actualizarlo con la ENIGH 2024.</span>
+                    <span lang="en">Python replication of Aradillas López's (2018) study on the impact of market power on Mexican households' welfare (COFECE, 2014 household survey), with a base for updating it with the 2024 survey.</span>
+                </p>
+                <div class="tarjeta-tecnologias">
+                    <span class="tag-tecnologia">Python</span>
+                    <span class="tag-tecnologia"><span lang="es">Competencia económica</span><span lang="en">Competition economics</span></span>
+                    <span class="tag-tecnologia"><span lang="es">Bienestar</span><span lang="en">Welfare</span></span>
+                </div>
+                <div class="tarjeta-links">
+                    <a href="https://github.com/benjov/Replica_COFECE" target="_blank" rel="noopener"><span lang="es">Ver repositorio →</span><span lang="en">View repository →</span></a>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <span class="tarjeta-etiqueta"><span lang="es">Datatón · impacto social</span><span lang="en">Datathon · social impact</span></span>
+                <h3 class="tarjeta-titulo"><span lang="es">Cuidar también cuesta</span><span lang="en">Caring also has a cost</span></h3>
+                <p class="tarjeta-descripcion">
+                    <span lang="es">Propuesta de análisis de datos para el datatón Dat4cción 2026, orientada a visibilizar los costos del trabajo de cuidados.</span>
+                    <span lang="en">Data-analysis proposal for the Dat4cción 2026 datathon, aimed at making visible the costs of care work.</span>
+                </p>
+                <div class="tarjeta-tecnologias">
+                    <span class="tag-tecnologia"><span lang="es">Análisis de datos</span><span lang="en">Data analysis</span></span>
+                    <span class="tag-tecnologia"><span lang="es">Economía del cuidado</span><span lang="en">Care economy</span></span>
+                </div>
+                <div class="tarjeta-links">
+                    <a href="https://github.com/benjov/dataton-cuidar-cuesta" target="_blank" rel="noopener"><span lang="es">Ver repositorio →</span><span lang="en">View repository →</span></a>
                 </div>
             </article>
 
