@@ -1,0 +1,20 @@
+# Claude Code — evita subir cualquier rastro de la herramienta al repo público
+.claude/
+.claude.json
+.claude.json.backup
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.clauderc
+claude_*.log
+
+# Foto original sin comprimir (7.8MB) — el sitio usa foto.jpg, ya optimizada
+BENJAMIN OLIVA 3.jpg
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
